@@ -1,0 +1,16 @@
+id = "entity_model_features"
+name = "Entity Model Features"
+version = "0.1.0"
+description = "OptiFine Custom Entity Models (CEM .jem/.jpm) parser, math animation evaluator, and debug geometry visualizer for Horizon — inspired by Traben-0's EMF."
+authors = ["thenule11-cmd", "Traben-0 (original mod)"]
+license = "LGPL-3.0"
+homepage = "https://github.com/Traben-0/Entity_Model_Features"
+issues = "https://github.com/Traben-0/Entity_Model_Features/issues"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "b7fad5b4222906033b3a3621924169e9256b1eee"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
